@@ -18,7 +18,7 @@ The AWS Bedrock Model Evaluation service offers three ways to evaluate foundatio
 
 **Steps for Hands-On Implementation**
 
-The tutorial outlines how to implement each approach using the AWS console. Key steps include:
+Implement each approach using the AWS console:
 
 1. **Give the evaluation a name and description.**
 2. **Select the foundation model(s) to evaluate.** 
@@ -26,4 +26,4 @@ The tutorial outlines how to implement each approach using the AWS console. Key 
 4. **Choose appropriate metrics.**
 5. **Provide a data set** (built-in or your own via an S3 bucket).
 6. **Specify an S3 bucket to store the results.**
-7. **For human-based evaluations, set up IAM roles and define instructions for the evaluation team.**
+7. **For human-based evaluations, set up IAM roles and define instructions for the evaluation team.** 
