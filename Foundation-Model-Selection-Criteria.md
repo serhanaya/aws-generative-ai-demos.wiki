@@ -24,4 +24,4 @@ Implement each approach using the AWS console:
 4. **Choose appropriate metrics.**
 5. **Provide a data set** (built-in or your own via an S3 bucket).
 6. **Specify an S3 bucket to store the results.**
-7. **For human-based evaluations, set up IAM roles and define instructions for the evaluation team.** 
+7. **For human-based evaluations, set up IAM roles and define instructions for the evaluation team.**  (expensive)
