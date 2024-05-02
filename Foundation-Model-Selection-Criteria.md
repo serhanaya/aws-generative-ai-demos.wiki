@@ -17,5 +17,3 @@
 
 * **Evaluation processes can be costly, so exercise caution before running them.**
 * **'Human' evaluation modes offer additional metrics and flexibility.** 
-
-Let me know if you want me to break down any of the other evaluation approaches in more detail! 
