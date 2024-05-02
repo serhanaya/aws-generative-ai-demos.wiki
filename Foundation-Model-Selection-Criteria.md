@@ -1,19 +1,29 @@
-**Key Takeaways**
+Using Amazon Bedrock:
 
-* **There are different approaches to selecting Foundation Models for Generative AI.**  Consider task type, your own criteria, and whether you have the resources to manage the evaluation processes.
-* **AWS Bedrock Model Evaluation Service** offers three primary approaches:
-    * **Automatic:** Quick and easy evaluation using built-in datasets and pre-selected metrics (accuracy, toxicity, robustness).
-    * **Human (Bring Your Own Team):** More flexible evaluation using your own datasets and more metric options. 
-    * **Human (AWS Managed):** AWS provides the evaluation team; ideal if you lack internal resources.  
+**Evaluation Approaches**
 
-**Steps for Automatic Evaluation**
+The AWS Bedrock Model Evaluation service offers three ways to evaluate foundation models:
 
-1. **Specify task type** (text generation, summarization, etc.)
-2. **Select Dataset** (built-in like Gigawatt or your own)
-3. **Choose metrics** (accuracy, toxicity, robustness)
-4. **Provide Amazon S3 bucket location** to store results.
+* **Automatic:**
+    * Specify the task type (e.g., text summarization).
+    * Select a built-in dataset (Gigawatt, XM) or provide your own data.
+    * Choose from limited metrics (accuracy, toxicity, robustness).
+* **Humans (Bring your own work team):**
+    * You provide the team to do the evaluation.
+    * Supports more metrics types than the automatic approach. 
+    * Select metrics, data sets, and rating methods (Likert scale, thumbs up/down).
+* **Humans (AWS Managed Work Team):**
+    * Hire an AWS team to do the evaluation.   
+    * Similar to bringing your own team, but AWS handles the staffing.
 
-**Important Notes**
+**Steps for Hands-On Implementation**
 
-* **Evaluation processes can be costly, so exercise caution before running them.**
-* **'Human' evaluation modes offer additional metrics and flexibility.** 
+The tutorial outlines how to implement each approach using the AWS console. Key steps include:
+
+1. **Give the evaluation a name and description.**
+2. **Select the foundation model(s) to evaluate.** 
+3. **Define the task type.**
+4. **Choose appropriate metrics.**
+5. **Provide a data set** (built-in or your own via an S3 bucket).
+6. **Specify an S3 bucket to store the results.**
+7. **For human-based evaluations, set up IAM roles and define instructions for the evaluation team.**
