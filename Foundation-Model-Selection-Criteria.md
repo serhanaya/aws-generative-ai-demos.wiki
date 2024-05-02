@@ -1,6 +1,4 @@
-Using Amazon Bedrock:
-
-**Evaluation Approaches**
+**Evaluation Using Amazon Bedrock:**
 
 The AWS Bedrock Model Evaluation service offers three ways to evaluate foundation models:
 
